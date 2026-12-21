@@ -26,7 +26,7 @@ Localized music app pages:
 
 Web apps:
 - Music Note Quiz: https://note.appstudioben.com/
-- MIDI Hub: https://easy-piano-hub.vercel.app/
+- MIDI Hub: https://midi-hub.appstudioben.com/
 
 Sitemap:
 - https://www.appstudioben.com/sitemap.xml

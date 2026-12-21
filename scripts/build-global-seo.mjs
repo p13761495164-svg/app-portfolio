@@ -38,7 +38,7 @@ const languageLinks = type => Object.entries(shared).map(([key,d]) => `<a href="
 const apps = [
   {name:"Music Note Quiz", icon:"music-note-icon.png", image:"music-note-screen.png", url:"https://note.appstudioben.com/", desc:d=>d.noteSummary},
   {name:"Easy Piano", icon:"easy-piano-icon.png", image:"easy-piano-screen.png", url:"https://apps.apple.com/app/easy-piano/id6789067441", desc:d=>d.pianoSummary},
-  {name:"MIDI Hub", icon:"midi-hub-icon.png", image:"midi-hub-screen-main.png", url:"https://easy-piano-hub.vercel.app/", desc:d=>d.pianoBullets[2]},
+  {name:"MIDI Hub", icon:"midi-hub-icon.png", image:"midi-hub-screen-main.png", url:"https://midi-hub.appstudioben.com/", desc:d=>d.pianoBullets[2]},
   {name:"Transpose Piano", icon:"transpose-icon.png", image:"IMG_3332.jpg", url:"https://apps.apple.com/jp/app/%E7%A7%BB%E8%B0%83%E9%92%A2%E7%90%B4/id6779110773", desc:d=>d.faq[2].a},
   {name:"Color Piano", icon:"color-icon.png", image:"color-screen.png", url:"https://apps.apple.com/jp/app/%E5%8F%98%E8%89%B2%E9%92%A2%E7%90%B4/id6778761563", desc:d=>d.pianoBullets[3]}
 ];
@@ -112,6 +112,6 @@ fs.writeFileSync(path.join(root,"robots.txt"),`User-agent: *\nAllow: /\n\nSitema
 const llmLanguagePages = Object.keys(shared)
   .map(lang => `- ${shared[lang].name}: ${origin}/${lang}/music-apps/`)
   .join("\n");
-fs.writeFileSync(path.join(root,"llms.txt"),`# App Studio Ben\n\nIndependent music learning apps for note reading, mobile piano, MIDI score practice and transposition. The site provides localized, human-readable pages in 15 languages.\n\nPrimary English pages:\n- ${origin}/en/music-apps/\n- ${origin}/en/note-reading-practice/\n- ${origin}/en/mobile-piano-app/\n\nLocalized music app pages:\n${llmLanguagePages}\n\nWeb apps:\n- Music Note Quiz: https://note.appstudioben.com/\n- MIDI Hub: https://easy-piano-hub.vercel.app/\n\nSitemap:\n- ${origin}/sitemap.xml\n`);
+fs.writeFileSync(path.join(root,"llms.txt"),`# App Studio Ben\n\nIndependent music learning apps for note reading, mobile piano, MIDI score practice and transposition. The site provides localized, human-readable pages in 15 languages.\n\nPrimary English pages:\n- ${origin}/en/music-apps/\n- ${origin}/en/note-reading-practice/\n- ${origin}/en/mobile-piano-app/\n\nLocalized music app pages:\n${llmLanguagePages}\n\nWeb apps:\n- Music Note Quiz: https://note.appstudioben.com/\n- MIDI Hub: https://midi-hub.appstudioben.com/\n\nSitemap:\n- ${origin}/sitemap.xml\n`);
 
 console.log(`Generated ${urls.length-1} localized pages in ${Object.keys(shared).length} languages.`);
