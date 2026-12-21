@@ -1,0 +1,32 @@
+# App Studio Ben
+
+Independent music learning apps for note reading, mobile piano, MIDI score practice and transposition. The site provides localized, human-readable pages in 15 languages.
+
+Primary English pages:
+- https://www.appstudioben.com/en/music-apps/
+- https://www.appstudioben.com/en/note-reading-practice/
+- https://www.appstudioben.com/en/mobile-piano-app/
+
+Localized music app pages:
+- English: https://www.appstudioben.com/en/music-apps/
+- 简体中文: https://www.appstudioben.com/zh-hans/music-apps/
+- 繁體中文: https://www.appstudioben.com/zh-hant/music-apps/
+- Español: https://www.appstudioben.com/es/music-apps/
+- Português: https://www.appstudioben.com/pt/music-apps/
+- हिन्दी: https://www.appstudioben.com/hi/music-apps/
+- العربية: https://www.appstudioben.com/ar/music-apps/
+- Bahasa Indonesia: https://www.appstudioben.com/id/music-apps/
+- 日本語: https://www.appstudioben.com/ja/music-apps/
+- 한국어: https://www.appstudioben.com/ko/music-apps/
+- Français: https://www.appstudioben.com/fr/music-apps/
+- Deutsch: https://www.appstudioben.com/de/music-apps/
+- Tiếng Việt: https://www.appstudioben.com/vi/music-apps/
+- Русский: https://www.appstudioben.com/ru/music-apps/
+- Türkçe: https://www.appstudioben.com/tr/music-apps/
+
+Web apps:
+- Music Note Quiz: https://note.appstudioben.com/
+- MIDI Hub: https://easy-piano-hub.vercel.app/
+
+Sitemap:
+- https://www.appstudioben.com/sitemap.xml
